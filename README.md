@@ -16,11 +16,6 @@ les tâches appréciées et les raisons du report.
 ```mermaid
 flowchart TD
     A["Ex2a – All the Things You Do<br/>4 réponses"] --> B["Profil des répondants"]
-    B --> C["Étudiante – Éducation"]
-    B --> D["Enseignante – Éducation"]
-    B --> E["Développeur – Informatique"]
-    B --> F["Chargée de communication"]
-
 
     B --> C["Étudiante<br/>Éducation et formation"]
     B --> D["Enseignante<br/>Éducation et formation"]
@@ -52,7 +47,17 @@ flowchart TD
     E4 --> G
     F4 --> G
 
-    G --> H["Toutes les personnes :<br/>tâches quotidiennes"]
-    G --> I["Les tâches répétitives<br/>ou contraignantes sont identifiées"]
+    G --> H["Points communs"]
+    G --> I["Différences"]
+
+    H --> H1["4/4 : réalisent leurs tâches principales tous les jours"]
+    H --> H2["3/4 : citent le manque de temps et les autres priorités"]
+    H --> H3["4/4 : reportent certaines tâches, au moins parfois"]
+
+    I --> I1["Durée : de 1 à 3 heures à plus de 5 heures"]
+    I --> I2["Les tâches appréciées varient selon les métiers"]
+    I --> I3["Les raisons du report ne sont pas toutes identiques"]
+
+"]
     G --> J["Les raisons du report<br/>varient selon les profils"]
 ```

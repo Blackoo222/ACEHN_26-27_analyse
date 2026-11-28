@@ -4,7 +4,7 @@ Projets pour le cours Methode et outil d'analyse
 
 # Bonjour a tous ! 👋 Moi c'est Drifa
 
-## Diagramme des réponses – Ex2a
+## Voila mon diagramme des réponses – Ex2a
 
 Ce diagramme synthétise les réponses recueillies
 au questionnaire « All the Things You Do ».

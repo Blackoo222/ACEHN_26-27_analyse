@@ -4,7 +4,6 @@ Projets pour le cours Methode et outil d'analyse
 
 # Bonjour a tous ! 👋 Moi c'est Drifa
 
-
 ## Diagramme des réponses – Ex2a
 
 Ce diagramme synthétise les réponses recueillies
@@ -14,6 +13,7 @@ activités quotidiennes, le temps consacré aux tâches,
 les tâches appréciées et les raisons du report.
 
 ```mermaid
+
 flowchart TD
     A["Ex2a – All the Things You Do<br/>4 réponses"] --> B["Profil des répondants"]
 
@@ -58,6 +58,4 @@ flowchart TD
     I --> I2["Les tâches appréciées varient selon les métiers"]
     I --> I3["Les raisons du report ne sont pas toutes identiques"]
 
-"]
-    G --> J["Les raisons du report<br/>varient selon les profils"]
 ```

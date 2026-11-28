@@ -5,9 +5,22 @@ Projets pour le cours Methode et outil d'analyse
 # Bonjour a tous ! 👋 Moi c'est Drifa
 
 
+## Diagramme des réponses – Ex2a
 
+Ce diagramme synthétise les réponses recueillies
+au questionnaire « All the Things You Do ».
+Il présente les profils des répondants, leurs
+activités quotidiennes, le temps consacré aux tâches,
+les tâches appréciées et les raisons du report.
+
+```mermaid
 flowchart TD
     A["Ex2a – All the Things You Do<br/>4 réponses"] --> B["Profil des répondants"]
+    B --> C["Étudiante – Éducation"]
+    B --> D["Enseignante – Éducation"]
+    B --> E["Développeur – Informatique"]
+    B --> F["Chargée de communication"]
+
 
     B --> C["Étudiante<br/>Éducation et formation"]
     B --> D["Enseignante<br/>Éducation et formation"]
@@ -42,3 +55,4 @@ flowchart TD
     G --> H["Toutes les personnes :<br/>tâches quotidiennes"]
     G --> I["Les tâches répétitives<br/>ou contraignantes sont identifiées"]
     G --> J["Les raisons du report<br/>varient selon les profils"]
+```

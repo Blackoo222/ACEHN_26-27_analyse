@@ -123,11 +123,21 @@ xychart-beta
 ## 📉 Comparaison des profils
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"xyChart":{"backgroundColor":"#FFFFFF","titleColor":"#172554","xAxisLabelColor":"#334155","yAxisLabelColor":"#334155","plotColorPalette":["#2563EB","#10B981","#EF4444"]}}}}%%
+---
+config:
+  theme: base
+  themeVariables:
+    xyChart:
+      backgroundColor: "#FFFFFF"
+      titleColor: "#172554"
+      xAxisLabelColor: "#172554"
+      yAxisLabelColor: "#172554"
+      plotColorPalette: "#2563EB,#10B981,#EF4444"
+---
 xychart-beta
     title "Temps consacré par profil"
     x-axis ["Étudiante", "Enseignante", "Développeur", "Communication"]
-    y-axis "Durée (heures, estimation)" 0 --> 6
+    y-axis "Durée estimée (heures)" 0 --> 6
     bar [2, 6, 4, 4]
 ```
 

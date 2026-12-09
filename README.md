@@ -1,15 +1,19 @@
 # ACEHN_26-27_analyse
 ### Projets pour le cours Méthodes et outils d'analyse
 
-# Bonjour à tous ! 👋 Moi, c'est Drifa.
+<h1 style="color: #EC4899;">Bonjour à tous ! 👋 Moi, c'est Drifa.</h1>
+
+<div align="center">
 
 # 🌳 Ex2a — All the Things You Do
-### Cartographie et analyse des réponses au questionnaire
+
+#### Cartographie et analyse des réponses au questionnaire
 
 Ce diagramme synthétise les réponses recueillies auprès de quatre répondants au questionnaire *« All the Things You Do »*.
 
 Il met en évidence leurs profils, leurs activités quotidiennes, le temps consacré aux tâches, les activités qu'ils apprécient ainsi que les raisons qui les conduisent à reporter certaines tâches.
 
+</div>
 ```mermaid
 flowchart TB
     A(["📊 ALL THE THINGS YOU DO<br/>4 répondants"]) 

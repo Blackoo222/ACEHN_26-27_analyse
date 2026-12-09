@@ -16,9 +16,6 @@
 
 <img src="https://img.shields.io/badge/Cartographie%20et%20analyse%20des%20r%C3%A9ponses%20au%20questionnaire-DB2777?style=for-the-badge&labelColor=DB2777" />
 
-</div>
-
-#### Cartographie et analyse des réponses au questionnaire
 
 Ce diagramme synthétise les réponses recueillies auprès de quatre répondants au questionnaire *« All the Things You Do »*.
 

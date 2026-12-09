@@ -245,3 +245,45 @@ flowchart LR
 | Communication | 3 à 5 heures | 🔴 Fréquemment |
 
 **Légende :** 🔵 Temps et activités · 🟢 Tendances communes · 🔴 Facteurs de difficulté
+
+
+
+
+---
+
+# 📊 2. Dashboard analytique – Synthèse des réponses
+
+## ⏱ Répartition du temps consacré aux tâches
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"pie1":"#2563EB","pie2":"#10B981","pie3":"#EF4444","pieTitleTextColor":"#172554","pieSectionTextColor":"#FFFFFF","pieLegendTextColor":"#172554","pieStrokeColor":"#FFFFFF","pieOuterStrokeWidth":"3px","pieOpacity":"1"}}}%%
+pie showData
+    title Temps quotidien consacré aux activités
+    "1 à 3 heures" : 1
+    "3 à 5 heures" : 2
+    "Plus de 5 heures" : 1
+```
+
+## 📊 Fréquence des observations
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"xyChart":{"backgroundColor":"#FFFFFF","titleColor":"#172554","xAxisLabelColor":"#334155","xAxisLineColor":"#94A3B8","xAxisTickColor":"#94A3B8","yAxisLabelColor":"#334155","yAxisLineColor":"#94A3B8","yAxisTickColor":"#94A3B8","plotColorPalette":["#2563EB","#10B981","#EF4444"],"plotColor0":"#2563EB","plotColor1":"#10B981","plotColor2":"#EF4444"}}}}%%
+xychart-beta
+    title "Fréquence des observations"
+    x-axis ["Tâches quotidiennes", "Manque de temps", "Report de tâches"]
+    y-axis "Répondants" 0 --> 4
+    bar [4, 3, 4]
+```
+
+## 📉 Comparaison des profils
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"xyChart":{"backgroundColor":"#FFFFFF","titleColor":"#172554","xAxisLabelColor":"#334155","yAxisLabelColor":"#334155","plotColorPalette":["#2563EB","#10B981","#EF4444"]}}}}%%
+xychart-beta
+    title "Temps consacré par profil"
+    x-axis ["Étudiante", "Enseignante", "Développeur", "Communication"]
+    y-axis "Durée (heures, estimation)" 0 --> 6
+    bar [2, 6, 4, 4]
+```
+
+**Remarque :** les durées représentées dans le dernier graphique sont des valeurs approximatives utilisées pour visualiser les catégories : 1–3 h = 2 h, 3–5 h = 4 h et plus de 5 h = 6 h. Elles ne constituent pas des durées exactes.

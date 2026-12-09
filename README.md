@@ -1,61 +1,118 @@
 # ACEHN_26-27_analyse
-Projets pour le cours Methode et outil d'analyse
+### Projets pour le cours Méthodes et outils d'analyse
 
+# Bonjour à tous ! 👋 Moi, c'est Drifa.
 
-# Bonjour a tous ! 👋 Moi c'est Drifa
+# 🌳 Ex2a — All the Things You Do
+### Cartographie et analyse des réponses au questionnaire
 
-## Voila mon diagramme des réponses – Ex2a
+Ce diagramme synthétise les réponses recueillies auprès de quatre répondants au questionnaire *« All the Things You Do »*.
 
-Ce diagramme synthétise les réponses recueillies
-au questionnaire « All the Things You Do ».
-Il présente les profils des répondants, leurs
-activités quotidiennes, le temps consacré aux tâches,
-les tâches appréciées et les raisons du report.
+Il met en évidence leurs profils, leurs activités quotidiennes, le temps consacré aux tâches, les activités qu'ils apprécient ainsi que les raisons qui les conduisent à reporter certaines tâches.
 
 ```mermaid
+flowchart TB
+    A(["📊 ALL THE THINGS YOU DO<br/>4 répondants"]) 
 
-flowchart TD
-    A["Ex2a – All the Things You Do<br/>4 réponses"] --> B["Profil des répondants"]
+    A --> B["👥 PROFILS DES RÉPONDANTS"]
 
-    B --> C["Étudiante<br/>Éducation et formation"]
-    B --> D["Enseignante<br/>Éducation et formation"]
-    B --> E["Développeur informatique<br/>Informatique et numérique"]
-    B --> F["Chargée de communication<br/>Communication et marketing"]
+    B --> C["🎓 Étudiante"]
+    B --> D["📚 Enseignante"]
+    B --> E["💻 Développeur informatique"]
+    B --> F["📢 Chargée de communication"]
 
-    C --> C1["Tâches : recherches,<br/>études et problèmes informatiques"]
-    C1 --> C2["Fréquence : tous les jours<br/>Durée : 1 à 3 heures"]
-    C2 --> C3["Apprécie : la pratique<br/>Report : fréquemment"]
-    C3 --> C4["Raisons : manque de temps<br/>et autres priorités"]
+    C --> C1["🔎 Recherches, études<br/>et problèmes informatiques"]
+    C1 --> C2["⏱ Tous les jours<br/>1 à 3 heures"]
+    C2 --> C3["💚 Apprécie : la pratique<br/>🔄 Report : fréquemment"]
+    C3 --> C4["⚠ Manque de temps<br/>Autres priorités"]
 
-    D --> D1["Tâches : préparer les cours,<br/>enseigner et évaluer"]
-    D1 --> D2["Fréquence : tous les jours<br/>Durée : plus de 5 heures"]
-    D2 --> D3["Apprécie : expliquer<br/>et accompagner les élèves"]
-    D3 --> D4["Report : parfois<br/>Manque de temps et priorités"]
+    D --> D1["📖 Préparer les cours,<br/>enseigner et évaluer"]
+    D1 --> D2["⏱ Tous les jours<br/>Plus de 5 heures"]
+    D2 --> D3["💚 Expliquer et<br/>accompagner les élèves<br/>🔄 Report : parfois"]
+    D3 --> D4["⚠ Manque de temps<br/>Autres priorités"]
 
-    E --> E1["Tâches : développer,<br/>tester et corriger des bugs"]
-    E1 --> E2["Fréquence : tous les jours<br/>Durée : 3 à 5 heures"]
-    E2 --> E3["Apprécie : créer des fonctionnalités<br/>et résoudre des problèmes"]
-    E3 --> E4["Report : parfois<br/>Manque de motivation et complexité"]
+    E --> E1["⚙ Développer, tester<br/>et corriger des bugs"]
+    E1 --> E2["⏱ Tous les jours<br/>3 à 5 heures"]
+    E2 --> E3["💚 Créer des fonctionnalités<br/>et résoudre des problèmes<br/>🔄 Report : parfois"]
+    E3 --> E4["⚠ Manque de motivation<br/>Complexité"]
 
-    F --> F1["Tâches : rédiger,<br/>créer des visuels et gérer les réseaux"]
-    F1 --> F2["Fréquence : tous les jours<br/>Durée : 3 à 5 heures"]
-    F2 --> F3["Apprécie : créer des contenus<br/>et imaginer des campagnes"]
-    F3 --> F4["Report : fréquemment<br/>Manque de temps et priorités"]
+    F --> F1["✍ Rédiger, créer des visuels<br/>et gérer les réseaux sociaux"]
+    F1 --> F2["⏱ Tous les jours<br/>3 à 5 heures"]
+    F2 --> F3["💚 Créer des contenus<br/>et imaginer des campagnes<br/>🔄 Report : fréquemment"]
+    F3 --> F4["⚠ Manque de temps<br/>Autres priorités"]
 
-    C4 --> G["Enseignements transversaux"]
+    C4 --> G["🔍 ANALYSE TRANSVERSALE"]
     D4 --> G
     E4 --> G
     F4 --> G
 
-    G --> H["Points communs"]
-    G --> I["Différences"]
+    G --> H["🤝 POINTS COMMUNS"]
+    G --> I["🔀 DIFFÉRENCES"]
 
-    H --> H1["4/4 : réalisent leurs tâches principales tous les jours"]
-    H --> H2["3/4 : citent le manque de temps et les autres priorités"]
-    H --> H3["4/4 : reportent certaines tâches, au moins parfois"]
+    H --> H1["4/4 réalisent leurs tâches<br/>principales tous les jours"]
+    H --> H2["3/4 évoquent le manque de temps<br/>et les autres priorités"]
+    H --> H3["4/4 reportent certaines tâches<br/>au moins parfois"]
 
-    I --> I1["Durée : de 1 à 3 heures à plus de 5 heures"]
-    I --> I2["Les tâches appréciées varient selon les métiers"]
-    I --> I3["Les raisons du report ne sont pas toutes identiques"]
+    I --> I1["⏱ Durée : de 1 à 3 heures<br/>à plus de 5 heures"]
+    I --> I2["Les activités appréciées<br/>varient selon les métiers"]
+    I --> I3["Les raisons du report<br/>ne sont pas identiques"]
 
+    classDef root fill:#172554,stroke:#0F172A,color:#FFFFFF,stroke-width:3px
+    classDef profiles fill:#E0E7FF,stroke:#6366F1,color:#312E81,stroke-width:2px
+    classDef student fill:#DBEAFE,stroke:#3B82F6,color:#1E3A8A
+    classDef teacher fill:#D1FAE5,stroke:#10B981,color:#064E3B
+    classDef developer fill:#F3E8FF,stroke:#A855F7,color:#581C87
+    classDef communication fill:#FFEDD5,stroke:#F97316,color:#7C2D12
+    classDef analysis fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:3px
+    classDef common fill:#CCFBF1,stroke:#0D9488,color:#134E4A
+    classDef differences fill:#FCE7F3,stroke:#EC4899,color:#831843
+
+    class A root
+    class B profiles
+    class C,C1,C2,C3,C4 student
+    class D,D1,D2,D3,D4 teacher
+    class E,E1,E2,E3,E4 developer
+    class F,F1,F2,F3,F4 communication
+    class G analysis
+    class H,H1,H2,H3 common
+    class I,I1,I2,I3 differences
+
+    linkStyle default stroke:#94A3B8,stroke-width:2px
 ```
+
+---
+
+## 🔎 Analyse des résultats
+
+### 1. Des profils et des activités variés
+
+Les quatre répondants exercent des activités différentes, mais partagent un point commun : leurs tâches principales sont réalisées quotidiennement.
+
+Les activités varient selon les domaines professionnels :
+- **Étudiante :** recherches, apprentissage et résolution de problèmes.
+- **Enseignante :** préparation pédagogique, transmission et évaluation.
+- **Développeur :** conception, développement et résolution de bugs.
+- **Chargée de communication :** création de contenus et gestion des réseaux sociaux.
+
+### 2. Une charge de travail différente
+
+Le temps consacré aux activités varie sensiblement :
+- 1 à 3 heures pour l'étudiante.
+- Plus de 5 heures pour l'enseignante.
+- 3 à 5 heures pour le développeur et la chargée de communication.
+
+Cela montre que la durée consacrée aux tâches dépend notamment du profil et de la nature des activités.
+
+### 3. Le report des tâches : des raisons communes
+
+Le manque de temps et les autres priorités constituent les principales raisons évoquées.
+
+Cependant, d'autres facteurs apparaissent, notamment le manque de motivation et la complexité de certaines tâches.
+
+### 4. Synthèse
+
+Les réponses montrent que, malgré la diversité des profils, le report de certaines tâches concerne l'ensemble des répondants.
+
+Le manque de temps semble être un facteur important, mais il n'explique pas à lui seul tous les comportements observés. Les habitudes de travail, la motivation et la nature des activités jouent également un rôle.
+
+*Cette analyse repose sur un échantillon de quatre répondants. Les résultats permettent d'identifier des tendances exploratoires, mais ne peuvent pas être généralisés à une population plus large.*

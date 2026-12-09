@@ -24,73 +24,38 @@ Il met en évidence leurs profils, leurs activités quotidiennes, le temps consa
 </div>
 
 ```mermaid
-flowchart TB
-    A(["📊 ALL THE THINGS YOU DO<br/>4 répondants"]) 
-
-    A --> B["👥 PROFILS DES RÉPONDANTS"]
-
-    B --> C["🎓 Étudiante"]
-    B --> D["📚 Enseignante"]
-    B --> E["💻 Développeur informatique"]
-    B --> F["📢 Chargée de communication"]
-
-    C --> C1["🔎 Recherches, études<br/>et problèmes informatiques"]
-    C1 --> C2["⏱ Tous les jours<br/>1 à 3 heures"]
-    C2 --> C3["💚 Apprécie : la pratique<br/>🔄 Report : fréquemment"]
-    C3 --> C4["⚠ Manque de temps<br/>Autres priorités"]
-
-    D --> D1["📖 Préparer les cours,<br/>enseigner et évaluer"]
-    D1 --> D2["⏱ Tous les jours<br/>Plus de 5 heures"]
-    D2 --> D3["💚 Expliquer et<br/>accompagner les élèves<br/>🔄 Report : parfois"]
-    D3 --> D4["⚠ Manque de temps<br/>Autres priorités"]
-
-    E --> E1["⚙ Développer, tester<br/>et corriger des bugs"]
-    E1 --> E2["⏱ Tous les jours<br/>3 à 5 heures"]
-    E2 --> E3["💚 Créer des fonctionnalités<br/>et résoudre des problèmes<br/>🔄 Report : parfois"]
-    E3 --> E4["⚠ Manque de motivation<br/>Complexité"]
-
-    F --> F1["✍ Rédiger, créer des visuels<br/>et gérer les réseaux sociaux"]
-    F1 --> F2["⏱ Tous les jours<br/>3 à 5 heures"]
-    F2 --> F3["💚 Créer des contenus<br/>et imaginer des campagnes<br/>🔄 Report : fréquemment"]
-    F3 --> F4["⚠ Manque de temps<br/>Autres priorités"]
-
-    C4 --> G["🔍 ANALYSE TRANSVERSALE"]
-    D4 --> G
-    E4 --> G
-    F4 --> G
-
-    G --> H["🤝 POINTS COMMUNS"]
-    G --> I["🔀 DIFFÉRENCES"]
-
-    H --> H1["4/4 réalisent leurs tâches<br/>principales tous les jours"]
-    H --> H2["3/4 évoquent le manque de temps<br/>et les autres priorités"]
-    H --> H3["4/4 reportent certaines tâches<br/>au moins parfois"]
-
-    I --> I1["⏱ Durée : de 1 à 3 heures<br/>à plus de 5 heures"]
-    I --> I2["Les activités appréciées<br/>varient selon les métiers"]
-    I --> I3["Les raisons du report<br/>ne sont pas identiques"]
-
-    classDef root fill:#172554,stroke:#0F172A,color:#FFFFFF,stroke-width:3px
-    classDef profiles fill:#E0E7FF,stroke:#6366F1,color:#312E81,stroke-width:2px
-    classDef student fill:#DBEAFE,stroke:#3B82F6,color:#1E3A8A
-    classDef teacher fill:#D1FAE5,stroke:#10B981,color:#064E3B
-    classDef developer fill:#F3E8FF,stroke:#A855F7,color:#581C87
-    classDef communication fill:#FFEDD5,stroke:#F97316,color:#7C2D12
-    classDef analysis fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:3px
-    classDef common fill:#CCFBF1,stroke:#0D9488,color:#134E4A
-    classDef differences fill:#FCE7F3,stroke:#EC4899,color:#831843
-
-    class A root
-    class B profiles
-    class C,C1,C2,C3,C4 student
-    class D,D1,D2,D3,D4 teacher
-    class E,E1,E2,E3,E4 developer
-    class F,F1,F2,F3,F4 communication
-    class G analysis
-    class H,H1,H2,H3 common
-    class I,I1,I2,I3 differences
-
-    linkStyle default stroke:#94A3B8,stroke-width:2px
+mindmap
+  root((📊 Ex2a<br/>All the Things You Do))
+    👥 Profils des répondants
+      🎓 Étudiante
+        Recherches et études
+        1 à 3 heures par jour
+        Apprécie la pratique
+        Report fréquent
+      📚 Enseignante
+        Préparer et enseigner
+        Plus de 5 heures par jour
+        Aime accompagner les élèves
+        Report occasionnel
+      💻 Développeur
+        Développer et tester
+        3 à 5 heures par jour
+        Aime créer et résoudre
+        Report occasionnel
+      📢 Communication
+        Rédiger et créer des visuels
+        3 à 5 heures par jour
+        Aime créer des contenus
+        Report fréquent
+    🔍 Analyse transversale
+      🤝 Points communs
+        4 sur 4 tâches quotidiennes
+        4 sur 4 reportent certaines tâches
+        3 sur 4 manque de temps et priorités
+      🔀 Différences
+        Temps consacré
+        Activités appréciées
+        Raisons du report
 ```
 
 # 📊 2. Dashboard analytique – Synthèse des réponses

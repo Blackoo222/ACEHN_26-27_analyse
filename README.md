@@ -80,25 +80,9 @@ flowchart TB
     linkStyle default stroke:#94A3B8,stroke-width:2px
 ```
 
----
-
-
-
-
-
-
-
-
-
-
-
-
-
----
-
 # 📊 2. Dashboard analytique – Synthèse des réponses
 
-## ⏱ Répartition du temps consacré aux tâches
+### ⏱ Répartition du temps consacré aux tâches
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"pie1":"#2563EB","pie2":"#10B981","pie3":"#EF4444","pieTitleTextColor":"#FFFFFF","pieLegendTextColor":"#FFFFFF","pieSectionTextColor":"#FFFFFF","pieStrokeColor":"#FFFFFF","pieOuterStrokeColor":"#FFFFFF","pieOuterStrokeWidth":"3px","pieOpacity":"1","background":"#172554","fontFamily":"Arial"}}}%%
@@ -141,4 +125,16 @@ xychart-beta
     bar [2, 6, 4, 4]
 ```
 
-**Remarque :** les durées représentées dans le dernier graphique sont des valeurs approximatives utilisées pour visualiser les catégories : 1–3 h = 2 h, 3–5 h = 4 h et plus de 5 h = 6 h. Elles ne constituent pas des durées exactes.
+---
+
+#  4. Conclusion générale
+
+L'analyse des quatre réponses met en évidence des habitudes de travail à la fois communes et différentes. Malgré la diversité des profils et des activités, le report de certaines tâches apparaît chez tous les répondants.
+
+Le manque de temps et les autres priorités constituent les principaux facteurs évoqués, tandis que la motivation et la complexité des tâches jouent également un rôle.
+
+Ce travail m'a permis de passer de réponses individuelles à une représentation structurée des données, puis d'en extraire des tendances grâce à la visualisation et à l'analyse.
+
+**En définitive, les données ne prennent tout leur sens que lorsqu'on les organise, les compare et les interprète.**
+
+*Analyse réalisée dans le cadre du cours Méthodes et outils d'analyse – Master ACEHN, Université Paris 8.*

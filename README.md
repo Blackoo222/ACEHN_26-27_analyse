@@ -101,7 +101,7 @@ flowchart TB
 ## ⏱ Répartition du temps consacré aux tâches
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"pie1":"#2563EB","pie2":"#10B981","pie3":"#EF4444","pieTitleTextColor":"#172554","pieSectionTextColor":"#FFFFFF","pieLegendTextColor":"#172554","pieStrokeColor":"#FFFFFF","pieOuterStrokeColor":"#FFFFFF","pieOuterStrokeWidth":"3px","pieOpacity":"1","fontFamily":"Arial","fontSize":"16px"}}}%%
+%%{init: {"theme":"base","themeVariables":{"pie1":"#2563EB","pie2":"#10B981","pie3":"#EF4444","pieTitleTextColor":"#FFFFFF","pieLegendTextColor":"#FFFFFF","pieSectionTextColor":"#FFFFFF","pieStrokeColor":"#FFFFFF","pieOuterStrokeColor":"#FFFFFF","pieOuterStrokeWidth":"3px","pieOpacity":"1","background":"#172554","fontFamily":"Arial"}}}%%
 pie showData
     title Temps quotidien consacré aux activités
     "1 à 3 heures" : 1

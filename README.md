@@ -3,7 +3,7 @@
 
 <div align="center">
 
-## Bonjour à tous ! 👋 Moi, c'est Drifa.
+## Bonjour à tous 👋 C'est Drifa :)
 
 </div>
 

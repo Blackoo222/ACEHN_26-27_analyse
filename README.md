@@ -174,3 +174,74 @@ Les activités appréciées dépendent des domaines professionnels : pratique et
 Malgré des profils différents, les quatre répondants présentent un point commun : ils reportent certaines tâches. Les raisons sont toutefois variées et dépendent à la fois de leur organisation, de leur motivation et de la complexité des activités.
 
 **Limite de l'analyse :** les résultats reposent sur quatre réponses uniquement. Ils permettent d'identifier des tendances exploratoires, mais ne sont pas représentatifs d'une population générale.
+
+
+
+---
+
+# 📊 2. Dashboard analytique – Synthèse des réponses
+
+### Répartition du temps consacré aux tâches
+
+```mermaid
+flowchart TB
+    A(["⏱ TEMPS QUOTIDIEN<br/>4 répondants"])
+
+    A --> B["1 à 3 heures"]
+    A --> C["3 à 5 heures"]
+    A --> D["Plus de 5 heures"]
+
+    B --> B1["1 répondant · 25 %"]
+    C --> C1["2 répondants · 50 %"]
+    D --> D1["1 répondant · 25 %"]
+
+    classDef blue fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px
+    classDef green fill:#D1FAE5,stroke:#059669,color:#064E3B,stroke-width:2px
+    classDef red fill:#FEE2E2,stroke:#DC2626,color:#7F1D1D,stroke-width:2px
+    classDef root fill:#172554,stroke:#1D4ED8,color:#FFFFFF,stroke-width:3px
+
+    class A root
+    class B,B1 blue
+    class C,C1 green
+    class D,D1 red
+
+    linkStyle default stroke:#94A3B8,stroke-width:2px
+```
+
+### Les principales tendances observées
+
+```mermaid
+flowchart LR
+    A(["📈 OBSERVATIONS"])
+
+    A --> B["Tâches quotidiennes"]
+    A --> C["Manque de temps<br/>et priorités"]
+    A --> D["Report de tâches"]
+
+    B --> B1["4 / 4"]
+    C --> C1["3 / 4"]
+    D --> D1["4 / 4"]
+
+    classDef blue fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px
+    classDef green fill:#D1FAE5,stroke:#059669,color:#064E3B,stroke-width:2px
+    classDef red fill:#FEE2E2,stroke:#DC2626,color:#7F1D1D,stroke-width:2px
+    classDef root fill:#172554,stroke:#1D4ED8,color:#FFFFFF,stroke-width:3px
+
+    class A root
+    class B,B1 blue
+    class C,C1 green
+    class D,D1 red
+
+    linkStyle default stroke:#94A3B8,stroke-width:2px
+```
+
+### Comparaison des profils
+
+| Profil | Temps consacré | Report |
+|---|---|---|
+| Étudiante | 1 à 3 heures | 🔴 Fréquemment |
+| Enseignante | Plus de 5 heures | 🟢 Parfois |
+| Développeur | 3 à 5 heures | 🟢 Parfois |
+| Communication | 3 à 5 heures | 🔴 Fréquemment |
+
+**Légende :** 🔵 Temps et activités · 🟢 Tendances communes · 🔴 Facteurs de difficulté

@@ -116,3 +116,61 @@ Les réponses montrent que, malgré la diversité des profils, le report de cert
 Le manque de temps semble être un facteur important, mais il n'explique pas à lui seul tous les comportements observés. Les habitudes de travail, la motivation et la nature des activités jouent également un rôle.
 
 *Cette analyse repose sur un échantillon de quatre répondants. Les résultats permettent d'identifier des tendances exploratoires, mais ne peuvent pas être généralisés à une population plus large.*
+
+
+---
+
+# 📈 2. Dashboard analytique – Synthèse des réponses
+
+Cette visualisation permet de comparer les réponses des quatre participants et de mettre en évidence les principales tendances observées.
+
+## Répartition du temps consacré aux tâches
+
+```mermaid
+pie showData
+    title Temps quotidien consacré aux activités
+    "1 à 3 heures" : 1
+    "3 à 5 heures" : 2
+    "Plus de 5 heures" : 1
+```
+
+## Les principales tendances observées
+
+```mermaid
+xychart-beta
+    title "Fréquence des observations"
+    x-axis ["Tâches quotidiennes", "Manque de temps / priorités", "Report de tâches"]
+    y-axis "Nombre de répondants" 0 --> 4
+    bar [4, 3, 4]
+```
+
+## Comparaison des profils
+
+| Profil | Temps consacré | Report des tâches |
+|---|---|---|
+| Étudiante | 1 à 3 heures | Fréquemment |
+| Enseignante | Plus de 5 heures | Parfois |
+| Développeur | 3 à 5 heures | Parfois |
+| Chargée de communication | 3 à 5 heures | Fréquemment |
+
+---
+
+# 🔎 3. Analyse et interprétation
+
+### Des activités quotidiennes communes
+
+Les quatre participants déclarent réaliser leurs principales activités tous les jours. Cependant, le temps consacré varie selon leur profil et leurs responsabilités.
+
+### Le manque de temps comme facteur important
+
+Trois répondants sur quatre évoquent le manque de temps et les autres priorités. Cela suggère que l'organisation du temps constitue un enjeu commun.
+
+### Des motivations différentes
+
+Les activités appréciées dépendent des domaines professionnels : pratique et apprentissage, transmission, création technique ou production de contenus.
+
+### Conclusion
+
+Malgré des profils différents, les quatre répondants présentent un point commun : ils reportent certaines tâches. Les raisons sont toutefois variées et dépendent à la fois de leur organisation, de leur motivation et de la complexité des activités.
+
+**Limite de l'analyse :** les résultats reposent sur quatre réponses uniquement. Ils permettent d'identifier des tendances exploratoires, mais ne sont pas représentatifs d'une population générale.

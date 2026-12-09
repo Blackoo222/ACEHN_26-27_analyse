@@ -1,7 +1,11 @@
 # ACEHN_26-27_analyse
 ### Projets pour le cours Méthodes et outils d'analyse
 
-<h1 style="color: #EC4899;">Bonjour à tous ! 👋 Moi, c'est Drifa.</h1>
+<div align="center">
+
+<img src="https://img.shields.io/badge/Bonjour%20%C3%A0%20tous%20!%20👋-Moi,%20c'est%20Drifa.-EC4899?style=for-the-badge&labelColor=EC4899" />
+
+</div>
 
 <div align="center">
 

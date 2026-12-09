@@ -3,16 +3,20 @@
 
 <div align="center">
 
-##Bonjour à tous ! 👋 Moi, c'est Drifa.
+## Bonjour à tous ! 👋 Moi, c'est Drifa.
 
 </div>
 
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🌳%20Ex2a%20—%20All%20the%20Things%20You%20Do-EC4899?style=for-the-badge&labelColor=EC4899" />
+# 🌳 Ex2a — All the Things You Do
 
+<div align="center">
 
+<img src="https://img.shields.io/badge/Cartographie%20et%20analyse%20des%20r%C3%A9ponses%20au%20questionnaire-DB2777?style=for-the-badge&labelColor=DB2777" />
+
+</div>
 
 #### Cartographie et analyse des réponses au questionnaire
 

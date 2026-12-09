@@ -23,9 +23,9 @@ Il met en évidence leurs profils, leurs activités quotidiennes, le temps consa
 
 </div>
 
-```mermaid
+ ```mermaid
 flowchart TB
-    A(["📊 ALL THE THINGS YOU DO<br/>4 répondants"])
+    A(["📊 ALL THE THINGS YOU DO<br/>4 répondants"]) 
 
     A --> B["👥 PROFILS DES RÉPONDANTS"]
 
@@ -34,45 +34,41 @@ flowchart TB
     B --> E["💻 Développeur informatique"]
     B --> F["📢 Chargée de communication"]
 
-    C --> C1["🔎 Recherches et études"]
-    C1 --> C2["⏱ 1 à 3 heures / jour"]
-    C2 --> C3["💚 Apprécie : la pratique"]
-    C2 --> C4["🔄 Report fréquent"]
-    C4 --> C5["⚠ Manque de temps<br/>Autres priorités"]
+    C --> C1["🔎 Recherches, études<br/>et problèmes informatiques"]
+    C1 --> C2["⏱ Tous les jours<br/>1 à 3 heures"]
+    C2 --> C3["💚 Apprécie : la pratique<br/>🔄 Report : fréquemment"]
+    C3 --> C4["⚠ Manque de temps<br/>Autres priorités"]
 
-    D --> D1["📖 Préparer les cours<br/>Enseigner et évaluer"]
-    D1 --> D2["⏱ Plus de 5 heures / jour"]
-    D2 --> D3["💚 Expliquer et accompagner"]
-    D2 --> D4["🔄 Report parfois"]
-    D4 --> D5["⚠ Manque de temps<br/>Autres priorités"]
+    D --> D1["📖 Préparer les cours,<br/>enseigner et évaluer"]
+    D1 --> D2["⏱ Tous les jours<br/>Plus de 5 heures"]
+    D2 --> D3["💚 Expliquer et<br/>accompagner les élèves<br/>🔄 Report : parfois"]
+    D3 --> D4["⚠ Manque de temps<br/>Autres priorités"]
 
-    E --> E1["⚙ Développer, tester<br/>Corriger des bugs"]
-    E1 --> E2["⏱ 3 à 5 heures / jour"]
-    E2 --> E3["💚 Créer et résoudre"]
-    E2 --> E4["🔄 Report parfois"]
-    E4 --> E5["⚠ Motivation et complexité"]
+    E --> E1["⚙ Développer, tester<br/>et corriger des bugs"]
+    E1 --> E2["⏱ Tous les jours<br/>3 à 5 heures"]
+    E2 --> E3["💚 Créer des fonctionnalités<br/>et résoudre des problèmes<br/>🔄 Report : parfois"]
+    E3 --> E4["⚠ Manque de motivation<br/>Complexité"]
 
-    F --> F1["✍ Rédiger et créer des visuels"]
-    F1 --> F2["⏱ 3 à 5 heures / jour"]
-    F2 --> F3["💚 Créer des contenus"]
-    F2 --> F4["🔄 Report fréquent"]
-    F4 --> F5["⚠ Manque de temps<br/>Autres priorités"]
+    F --> F1["✍ Rédiger, créer des visuels<br/>et gérer les réseaux sociaux"]
+    F1 --> F2["⏱ Tous les jours<br/>3 à 5 heures"]
+    F2 --> F3["💚 Créer des contenus<br/>et imaginer des campagnes<br/>🔄 Report : fréquemment"]
+    F3 --> F4["⚠ Manque de temps<br/>Autres priorités"]
 
-    C5 --> G["🔍 ANALYSE TRANSVERSALE"]
-    D5 --> G
-    E5 --> G
-    F5 --> G
+    C4 --> G["🔍 ANALYSE TRANSVERSALE"]
+    D4 --> G
+    E4 --> G
+    F4 --> G
 
     G --> H["🤝 POINTS COMMUNS"]
     G --> I["🔀 DIFFÉRENCES"]
 
-    H --> H1["4/4 : tâches quotidiennes"]
-    H --> H2["3/4 : manque de temps"]
-    H --> H3["4/4 : report de tâches"]
+    H --> H1["4/4 réalisent leurs tâches<br/>principales tous les jours"]
+    H --> H2["3/4 évoquent le manque de temps<br/>et les autres priorités"]
+    H --> H3["4/4 reportent certaines tâches<br/>au moins parfois"]
 
-    I --> I1["Durée de travail"]
-    I --> I2["Activités appréciées"]
-    I --> I3["Raisons du report"]
+    I --> I1["⏱ Durée : de 1 à 3 heures<br/>à plus de 5 heures"]
+    I --> I2["Les activités appréciées<br/>varient selon les métiers"]
+    I --> I3["Les raisons du report<br/>ne sont pas identiques"]
 
     classDef root fill:#172554,stroke:#0F172A,color:#FFFFFF,stroke-width:3px
     classDef profiles fill:#E0E7FF,stroke:#6366F1,color:#312E81,stroke-width:2px
@@ -86,10 +82,10 @@ flowchart TB
 
     class A root
     class B profiles
-    class C,C1,C2,C3,C4,C5 student
-    class D,D1,D2,D3,D4,D5 teacher
-    class E,E1,E2,E3,E4,E5 developer
-    class F,F1,F2,F3,F4,F5 communication
+    class C,C1,C2,C3,C4 student
+    class D,D1,D2,D3,D4 teacher
+    class E,E1,E2,E3,E4 developer
+    class F,F1,F2,F3,F4 communication
     class G analysis
     class H,H1,H2,H3 common
     class I,I1,I2,I3 differences
